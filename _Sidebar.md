@@ -1,1 +1,1 @@
-w
+Welcome to the s9xxx wiki!
