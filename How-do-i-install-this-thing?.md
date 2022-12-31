@@ -1,0 +1,1 @@
+Well to install OpenWrt in your devices. You must install balenaEtcher or using the utility called dd in linux. First you have to download the image.gz which is the image for OpenWrt which you can get [here](https://github.com/kurtkurtk/amlogic-s9xxx-openwrt/releases) from my releases. After that you can A. use balenaEtcher to flash your SD cards
